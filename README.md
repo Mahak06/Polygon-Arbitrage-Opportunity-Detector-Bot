@@ -158,20 +158,6 @@ cargo run
 - **Database Persistence**: All opportunities are stored for historical analysis
 
 
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-
-## 📞 Support
-
-If you encounter any issues or have questions:
-
-1. Check the [Issues](https://github.com/Mahak06/Polygon-Arbitrage-Opportunity-Detector-Bot.git/issues) section
-2. Review the database diagnostic tools in the repository
-3. Ensure all environment variables are correctly set
-4. Verify your Polygon RPC URL is accessible
-
 ## 🎉 Acknowledgments
 
 - Polygon Network for providing a robust DeFi ecosystem

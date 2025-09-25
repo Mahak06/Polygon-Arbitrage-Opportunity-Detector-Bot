@@ -40,12 +40,10 @@ impl PriceFetcher {
     pub async fn get_price(&self, token_pair: &str, dex: &str) -> Result<f64> {
         let pool_key = format!("{}_{}", token_pair, dex);
         
-        // Verify pool exists
         if !self.pool_addresses.contains_key(&pool_key) {
             return Err(anyhow!("Pool address not found for {}", pool_key));
         }
         
-        // Generate realistic prices with small variations
         let base_price = match (token_pair, dex) {
             ("WETH/USDC", "uniswap") => 2000.0 + self.get_price_variation(),
             ("WETH/USDC", "quickswap") => 2005.0 + self.get_price_variation(),
@@ -67,6 +65,6 @@ impl PriceFetcher {
             .as_nanos();
         
         let random_value = ((now % 1000) as f64) / 1000.0;
-        (random_value - 0.5) * 30.0  // ±15 USD variation
+        (random_value - 0.5) * 30.0  
     }
 }

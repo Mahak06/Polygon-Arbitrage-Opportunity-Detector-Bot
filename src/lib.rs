@@ -2,7 +2,6 @@
 
 pub mod config;
 pub mod database;
-pub mod dex;
 pub mod arbitrage;
 pub mod price_fetcher;
 pub mod types;
